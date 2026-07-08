@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kirsten Martin — Software Engineer</title>
+<meta name="description" content="Kirsten Martin — Software Engineering student and full-stack developer. Portfolio, projects, and contact.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,400;1,9..144,500&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="grain"></div>
+
+<nav class="nav" id="nav">
+  <a href="#top" class="nav__mark">KM</a>
+  <div class="nav__links">
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#work">Work</a>
+    <a href="#future-interns">Future Interns</a>
+    <a href="#contact" class="nav__cta">Contact</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero" id="top">
+  <div class="hero__text">
+    <p class="eyebrow">Software Engineering — University of Stirling</p>
+    <h1 class="hero__name">Kirsten<br><em>Martin</em></h1>
+    <p class="hero__tagline">Full-stack developer with a designer's eye — building considered, well-crafted software from Sharjah, UAE.</p>
+    <div class="hero__actions">
+      <a href="#work" class="btn btn--solid">See the work</a>
+      <a href="#contact" class="btn btn--ghost">Get in touch</a>
+    </div>
+  </div>
+  <div class="hero__orb-stage">
+    <div id="orb-canvas"></div>
+    <div class="orb-plinth"></div>
+  </div>
+  <button class="scroll-cue" aria-label="Scroll to about section" onclick="document.getElementById('about').scrollIntoView({behavior:'smooth'})">
+    <span></span>
+  </button>
+</header>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="section-head">
+    <p class="eyebrow">About</p>
+    <h2>Two crafts, one eye for detail.</h2>
+  </div>
+  <div class="about__grid">
+    <div class="about__copy">
+      <p>I'm a BSc (Hons) Software Engineering student at the <strong>University of Stirling</strong> (RAKEZ, Ras Al Khaimah), currently building out my full-stack foundations — from database design and systems programming to applied AI.</p>
+      <p>Before code, there was canvas. I run <strong>Kirsten's Canvas</strong>, a beautician and makeup artist brand — and that background shows up in how I build: I care as much about how an interface feels as how it functions. Composition, palette, and rhythm aren't afterthoughts for me, they're part of the engineering.</p>
+      <p>Right now I'm focused on full-stack development — React and Node on the front, Python and Flask underneath — and looking for opportunities to build real products for real people.</p>
+    </div>
+    <div class="about__facts">
+      <div class="fact">
+        <span class="fact__label">Based in</span>
+        <span class="fact__value">Sharjah, UAE</span>
+      </div>
+      <div class="fact">
+        <span class="fact__label">Studying</span>
+        <span class="fact__value">BSc (Hons) Software Engineering</span>
+      </div>
+      <div class="fact">
+        <span class="fact__label">Institution</span>
+        <span class="fact__value">University of Stirling, RAKEZ</span>
+      </div>
+      <div class="fact">
+        <span class="fact__label">Role</span>
+        <span class="fact__value">Joint Secretary, SQA Student Council</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section class="skills" id="skills">
+  <div class="section-head">
+    <p class="eyebrow">Skills</p>
+    <h2>The stack, so far.</h2>
+  </div>
+  <div class="skills__grid">
+    <div class="skill-group">
+      <h3>Languages</h3>
+      <div class="chips">
+        <span class="chip">Python</span>
+        <span class="chip">Java</span>
+        <span class="chip">C</span>
+        <span class="chip">JavaScript (ES6+)</span>
+        <span class="chip">SQL</span>
+        <span class="chip">HTML / CSS</span>
+        <span class="chip">Visual Basic</span>
+      </div>
+    </div>
+    <div class="skill-group">
+      <h3>Frameworks &amp; Libraries</h3>
+      <div class="chips">
+        <span class="chip">Flask</span>
+        <span class="chip">SQLAlchemy</span>
+        <span class="chip">React</span>
+        <span class="chip">Node / Express</span>
+        <span class="chip">JavaFX</span>
+        <span class="chip">JUnit</span>
+        <span class="chip">Bootstrap</span>
+      </div>
+    </div>
+    <div class="skill-group">
+      <h3>Tools</h3>
+      <div class="chips">
+        <span class="chip">Git / GitHub</span>
+        <span class="chip">VS Code</span>
+        <span class="chip">Eclipse</span>
+        <span class="chip">Android Studio</span>
+        <span class="chip">IntelliJ IDEA</span>
+        <span class="chip">Figma</span>
+      </div>
+    </div>
+    <div class="skill-group">
+      <h3>Cloud &amp; Platforms</h3>
+      <div class="chips">
+        <span class="chip">Google Cloud Platform</span>
+        <span class="chip">Jenkins</span>
+        <span class="chip">WordPress</span>
+        <span class="chip">Apache Server</span>
+        <span class="chip">MongoDB Atlas</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section class="work" id="work">
+  <div class="section-head">
+    <p class="eyebrow">Selected Work</p>
+    <h2>Projects, built end to end.</h2>
+  </div>
+  <div class="work__grid">
+
+    <article class="card tilt">
+      <div class="card__top">
+        <span class="card__date">Dec 2025</span>
+        <h3>Smart Attendance System</h3>
+      </div>
+      <p class="card__stack">Python · Flask · SQLAlchemy · JavaScript · OpenCV</p>
+      <p class="card__desc">A full-stack web application featuring automated facial verification and dynamic QR code generation for secure student check-ins, with a relational schema for records, session logs, and role-based permissions.</p>
+      <ul class="card__points">
+        <li>Secure authentication via Flask-Login and RBAC</li>
+        <li>Facial verification + QR check-in flow</li>
+        <li>Documented API endpoints &amp; deployment specs</li>
+      </ul>
+    </article>
+
+    <article class="card tilt">
+      <div class="card__top">
+        <span class="card__date">Feb 2026</span>
+        <h3>ATM Simulation System</h3>
+      </div>
+      <p class="card__stack">VB.NET · Visual Studio · .NET Framework</p>
+      <p class="card__desc">A console-based banking application simulating real-world ATM functionality — withdrawals, deposits, and balance inquiries — with careful attention to input validation.</p>
+      <ul class="card__points">
+        <li>Complex conditional logic for input validation</li>
+        <li>Structured, modular code design</li>
+        <li>Built for scalability and readability</li>
+      </ul>
+    </article>
+
+    <article class="card tilt">
+      <div class="card__top">
+        <span class="card__date">Apr 2026</span>
+        <h3>Web Infrastructure &amp; Server Management</h3>
+      </div>
+      <p class="card__stack">Apache · Linux · Network Protocols</p>
+      <p class="card__desc">Configured and deployed an Apache HTTP environment with custom directives, virtual hosts, and structured logging for secure multi-site hosting.</p>
+      <ul class="card__points">
+        <li>ServerName, DirectoryIndex &amp; custom LogLevel config</li>
+        <li>Virtual host &amp; permission management</li>
+        <li>Documented architecture &amp; troubleshooting workflows</li>
+      </ul>
+    </article>
+
+    <article class="card tilt">
+      <div class="card__top">
+        <span class="card__date">May 2025</span>
+        <h3>ExploreCity: Japan</h3>
+      </div>
+      <p class="card__stack">HTML5 · CSS3 · JavaScript · Figma</p>
+      <p class="card__desc">A responsive multi-page travel agency site built as a front-end practice project around a minimalist Japanese aesthetic — wireframed in Figma before a line of code was written.</p>
+      <ul class="card__points">
+        <li>High-fidelity Figma wireframes first</li>
+        <li>Flexbox &amp; Grid for a seamless responsive layout</li>
+        <li>Semantic HTML &amp; compressed assets for performance</li>
+      </ul>
+    </article>
+
+  </div>
+</section>
+
+<!-- FUTURE INTERNS -->
+<section class="future" id="future-interns">
+  <div class="section-head">
+    <p class="eyebrow">Future Interns</p>
+    <h2>Internship task work.</h2>
+  </div>
+  <div class="future__row">
+    <div class="future__card">
+      <span class="card__date">FUTURE_FS_02</span>
+      <h3>Client Lead Management System</h3>
+      <p class="card__stack">MongoDB · Express · React · Node (MERN) · JWT</p>
+      <p class="card__desc">A mini CRM for managing client leads, built with a pastel glassmorphism interface and JWT-based authentication — end to end on the MERN stack.</p>
+    </div>
+    <div class="future__card">
+      <span class="card__date">In progress</span>
+      <h3>This portfolio</h3>
+      <p class="card__stack">HTML5 · CSS3 · JavaScript · Three.js</p>
+      <p class="card__desc">The site you're looking at right now — designed and built as a full-stack internship task, from concept to deployment.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="section-head">
+    <p class="eyebrow">Contact</p>
+    <h2>Let's build something.</h2>
+  </div>
+  <div class="contact__grid">
+    <p class="contact__lead">Open to internships, freelance builds, and full-stack roles. The fastest way to reach me is email.</p>
+    <div class="contact__links">
+      <a href="mailto:contact.kiramartin@gmail.com" class="contact__link">
+        <span class="contact__label">Email</span>
+        <span class="contact__value">contact.kiramartin@gmail.com</span>
+      </a>
+      <a href="tel:+971567161964" class="contact__link">
+        <span class="contact__label">Phone</span>
+        <span class="contact__value">+971 56 716 1964</span>
+      </a>
+      <a href="https://linkedin.com/ae/kirstensaintmartin" target="_blank" rel="noopener" class="contact__link">
+        <span class="contact__label">LinkedIn</span>
+        <span class="contact__value">kirstensaintmartin</span>
+      </a>
+      <a href="https://github.com/stencilitis" target="_blank" rel="noopener" class="contact__link">
+        <span class="contact__label">GitHub</span>
+        <span class="contact__value">stencilitis</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <span>Kirsten Martin — Sharjah, UAE</span>
+  <span>Designed &amp; built by hand</span>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
