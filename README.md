@@ -28,31 +28,6 @@ Then open `http://localhost:8000` in your browser.
 
 (Opening `index.html` directly also works, but a local server avoids any browser CORS quirks with the Google Fonts / Three.js CDN requests.)
 
-## Deployment
-
-**Option A — GitHub Pages (fastest, free)**
-
-GitHub Pages hosts static files directly, so once it's set up the site stays live 24/7 at no cost — there's no server to keep running, and it only redeploys when you push new changes.
-
-1. **Create the repo.** On github.com, click **New repository**, name it `FUTURE_FS_01`, and keep it **public** (Pages on a private repo needs GitHub Pro). Click **Create repository**.
-2. **Push your files** from this folder on your computer:
-   ```bash
-   cd path/to/portfolio
-   git init
-   git add .
-   git commit -m "Initial portfolio site"
-   git branch -M main
-   git remote add origin https://github.com/stencilitis/FUTURE_FS_01.git
-   git push -u origin main
-   ```
-3. **Turn on Pages.** In the repo, go to **Settings → Pages**. Under **Source**, choose the `main` branch and `/ (root)` folder, then **Save**.
-4. **Wait about a minute**, then refresh the Pages settings page — you'll see a banner with your live URL: `https://stencilitis.github.io/FUTURE_FS_01/`.
-5. **Updating later:** any future `git push` to `main` redeploys the site automatically within a minute or two — no extra steps needed.
-
-**Option B — Netlify / Vercel**
-1. Create a free account and connect your GitHub repo.
-2. Since this is a static site, no build command is needed — set the publish directory to the project root.
-3. Deploy. Both platforms give you a free subdomain, with the option to add a custom domain later.
 
 ## Content sources
 
