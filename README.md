@@ -56,10 +56,11 @@ GitHub Pages hosts static files directly, so once it's set up the site stays liv
 
 ## Content sources
 
-All resume content (education, projects, skills, leadership) is pulled directly from Kirsten Martin's CV. The Future Interns section highlights the Client Lead Management System (MERN stack) and this portfolio itself.
+All resume content (education, projects, skills, leadership) is pulled directly my personal CV. The Future Interns section highlights the Client Lead Management System (MERN stack) and this portfolio itself.
 
 ## Possible next steps
 
+Here are some improvements I may do in the future
 - Wire the contact section to a real form (e.g. via a Formspree endpoint or a small Node/Express backend) instead of `mailto:`
 - Add a blog section for write-ups on each project
 - Add a dark/light mode toggle
